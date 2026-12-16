@@ -28,6 +28,13 @@ To remove it, delete the DLL from `mods`.
 
 `LARP_EXIT_GAME=0` leaves both the item and the quit path to the title.
 
+## My other mods
+
+- [GTA+ Unlock](https://github.com/SavageCore/larp-gta-plus-unlock): makes the title's
+  local GTA+ membership checks report an active membership.
+- [Quicksave](https://github.com/SavageCore/larp-quicksave): F5 quick save and F6 quick
+  load for the title without opening the pause menu.
+
 ## Verify the download
 
 Each release ships `larp_exit_game.dll.sha256` beside the DLL:
@@ -103,11 +110,6 @@ the DLL and the checksum file.
 - It works wherever a DLL can be loaded into the process that maps the supported image;
   a runner's `mods` folder is the usual install. The runner itself is not modified.
 - Unsigned. Use at your own risk. Not affiliated with Rockstar Games or skuza.
-
-## My other mods
-
-- [GTA+ Unlock](https://github.com/SavageCore/larp-gta-plus-unlock): makes the title's
-  local GTA+ membership checks report an active membership.
 
 ## Credits
 
