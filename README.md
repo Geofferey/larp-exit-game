@@ -103,6 +103,11 @@ the DLL and the checksum file.
   the runner's `mods` folder is the supported install.
 - Unsigned. Use at your own risk. Not affiliated with Rockstar Games or skuza.
 
+## My other mods
+
+- [GTA+ Unlock](https://github.com/SavageCore/larp-gta-plus-unlock): makes the title's
+  local GTA+ membership checks report an active membership.
+
 ## Credits
 
 The Exit Game implementation is by [Geofferey](https://github.com/Geofferey), as
