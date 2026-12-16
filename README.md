@@ -1,6 +1,6 @@
 # Exit Game
 
-A standalone native mod for LARP-based runners (VODKA, LarpCity and other forks) that
+A standalone native mod for VIctory/LARP-based runners (VODKA, LarpCity and other forks) that
 shows the pause menu's **Exit Game** item and makes it end the title instead of reloading
 the last save. It is a DLL: the runner loads every `.dll` and `.asi` in its `mods` folder
 before the title starts.
