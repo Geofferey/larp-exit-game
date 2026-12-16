@@ -9,6 +9,11 @@ This is the standalone form of the Exit Game feature from
 [skuza-oss/vodka#2857](https://github.com/skuza-oss/vodka/pull/2857), so it can be used
 without that PR being merged.
 
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/e24d1bd9-9d4b-48f9-8378-15c748c2e66f" />
+
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/82ef92f9-ca83-4b6d-b17d-7ab60a4419c5" />
+
+
 ## Install
 
 1. Download `larp_exit_game.dll` from the
