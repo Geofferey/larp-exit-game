@@ -1,9 +1,10 @@
 # Exit Game
 
-A standalone native mod for VIctory/LARP-based runners (VODKA, LarpCity and other forks) that
-shows the pause menu's **Exit Game** item and makes it end the title instead of reloading
-the last save. It is a DLL: the runner loads every `.dll` and `.asi` in its `mods` folder
-before the title starts.
+A standalone native mod for the title that shows the pause menu's **Exit Game** item and
+makes it end the title instead of reloading the last save. It is a DLL and works on the
+title's own code in memory, so it does not depend on the runner that launched the game:
+VODKA, LarpCity, [Kelvaroq](https://github.com/fablinoo/kelvaroq) and other runners all
+work, as does any loader that puts the DLL in the game process.
 
 This is the standalone form of the Exit Game feature from
 [skuza-oss/vodka#2857](https://github.com/skuza-oss/vodka/pull/2857), so it can be used
@@ -61,10 +62,10 @@ The DLL is unsigned, so Windows SmartScreen may warn; the hash is the check.
   - **Shown.** The call to `SetExitGameVisible` in the pause menu is redirected through
     a thunk that makes the visible flag 1. The item is shown only when the quit path is
     in place.
-- **Ending.** It closes the title's window, which is what the close button does: the
-  runner suspends the title, drains saves and ends the process. If the runner does not
-  handle the close (the window procedure is still the title's), or the process is still
-  running after 10 seconds, the process is ended directly.
+- **Ending.** It closes the title's window, which is what the close button does: a runner
+  that handles the close suspends the title, drains saves and ends the process. If the
+  close is not handled (the window procedure is still the title's), or the process is
+  still running after 10 seconds, the process is ended directly.
 
 Only the mapped image changes; the title's files are untouched.
 
@@ -100,7 +101,7 @@ the DLL and the checksum file.
 - Local and in-memory only: it changes what the title's own code does in this process.
   Nothing is written to the game files.
 - It works wherever a DLL can be loaded into the process that maps the supported image;
-  the runner's `mods` folder is the supported install.
+  a runner's `mods` folder is the usual install. The runner itself is not modified.
 - Unsigned. Use at your own risk. Not affiliated with Rockstar Games or skuza.
 
 ## My other mods
