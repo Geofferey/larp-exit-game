@@ -34,6 +34,8 @@ To remove it, delete the DLL from `mods`.
   local GTA+ membership checks report an active membership.
 - [Quicksave](https://github.com/SavageCore/larp-quicksave): F5 quick save and F6 quick
   load for the title without opening the pause menu.
+- [RSG Account](https://github.com/SavageCore/larp-rsg-account): makes the Rockstar
+  Account Linking Reward report as owned.
 
 ## Verify the download
 
