@@ -28,6 +28,12 @@ To remove it, delete the DLL from `mods`.
 
 `LARP_EXIT_GAME=0` leaves both the item and the quit path to the title.
 
+## Also from Geofferey
+
+- [Skip Player Inputs](https://github.com/Geofferey/larp-skip-player-inputs): skips the
+  ACCOUNT PICKER / PLAYER start screen and the "Controller Disconnected" message after it,
+  through the title's own code, so the game goes straight to your most recent save.
+
 ## My other mods
 
 - [GTA+ Unlock](https://github.com/SavageCore/larp-gta-plus-unlock): makes the title's
