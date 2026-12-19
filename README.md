@@ -34,7 +34,7 @@ To remove it, delete the DLL from `mods`.
   ACCOUNT PICKER / PLAYER start screen and the "Controller Disconnected" message after it,
   through the title's own code, so the game goes straight to your most recent save.
 
-## My other mods
+## SavageCore's other mods
 
 - [GTA+ Unlock](https://github.com/SavageCore/larp-gta-plus-unlock): makes the title's
   local GTA+ membership checks report an active membership.
